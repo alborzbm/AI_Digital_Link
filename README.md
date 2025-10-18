@@ -61,7 +61,7 @@ Follow these steps to get the project running on your local machine.
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI_Digital_Link.git
+git clone https://github.com/alborzbm/AI_Digital_Link.git
 cd AI_Digital_Link
 ```
 
