@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# IDE files (VSCode, PyCharm)
+.idea/
+.vscode/
+
+# Model files (We don't usually track large weight files)
+*.h5
+*.weights.h5
+
+# Generated images
+# Ignore all .png files...
+*.png
+*.jpg
+
+# ...EXCEPT the specific plots we want to show in the README.
+!ber_plot.png
+!constellation.png
